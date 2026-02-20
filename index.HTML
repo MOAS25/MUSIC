@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="El teu nom">
+    <meta name="description" content="Pàgina web sobre el grup Queen">
+    <meta name="keywords" content="Queen, rock, Freddie Mercury, música">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Queen - Grup Musical</title>
+
+    <!-- FAVICON -->
+    <link rel="icon" type="image/png" href="https://upload.wikimedia.org/wikipedia/commons/0/0f/Queen_logo.svg">
+
+    <style>
+        body{
+            margin:0;
+            font-family: Arial, sans-serif;
+            background-color:#f4f4f4;
+        }
+
+        header{
+            background: linear-gradient(to right, #000000, #b30000);
+            color:white;
+            text-align:center;
+            padding:40px 20px;
+        }
+
+        header img{
+            width:250px;
+            border-radius:10px;
+        }
+
+        section{
+            padding:20px;
+        }
+
+        .flex{
+            display:flex;
+            flex-wrap:wrap;
+            gap:20px;
+            justify-content:center;
+        }
+
+        .card{
+            flex:1 1 300px;
+            background:white;
+            padding:15px;
+            border-radius:12px;
+            box-shadow:0 4px 8px rgba(0,0,0,0.2);
+        }
+
+        img{
+            max-width:100%;
+            border-radius:10px;
+        }
+
+        table{
+            width:100%;
+            border-collapse:collapse;
+            background:white;
+        }
+
+        th, td{
+            border:1px solid black;
+            padding:10px;
+            text-align:center;
+        }
+
+        th{
+            background-color:black;
+            color:white;
+        }
+
+        iframe{
+            width:350px;
+            height:200px;
+            border-radius:10px;
+        }
+
+        footer{
+            background:black;
+            color:white;
+            text-align:center;
+            padding:20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Queen</h1>
+    <img src="artwork-440x440.jpg" alt="Queen en 1977">
+    <p>
+        <a href="https://www.queenonline.com" target="_blank" style="color:white;">
+            Web Oficial de Queen
+        </a>
+    </p>
+</header>
+
+<section>
+    <h2>Cançó més famosa - Bohemian Rhapsody</h2>
+    <!-- IMPORTANT: posa el fitxer mp3 a la mateixa carpeta -->
+    <audio controls>
+        <source src="Queen  Bohemian Rhapsody (Official Video Remastered).mp3" type="audio/mpeg">
+        El teu navegador no suporta àudio.
+    </audio>
+</section>
+
+<section>
+    <h2>Imatges del grup</h2>
+    <div class="flex">
+        <div class="card">
+            <img src= queen-live-aid3.jpg> 
+            <p>Queen al concert Live Aid (1985).</p>
+        </div>
+
+        <div class="card">
+            <img src="779f782722620ef5fa60ea10a903ac3e.jpg">
+            <p>Queen als anys 70.</p>
+        </div>
+
+        <div class="card">
+            <img src="p0b4j38t.jpg">
+            <p>Freddie Mercury en concert.</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Components del grup</h2>
+    <ol>
+        <li>Freddie Mercury</li>
+        <li>Brian May</li>
+        <li>Roger Taylor</li>
+        <li>John Deacon</li>
+    </ol>
+</section>
+
+<section>
+    <h2>Instruments</h2>
+    <ul>
+        <li>Veu</li>
+        <li>Guitarra elèctrica</li>
+        <li>Baix</li>
+        <li>Bateria</li>
+        <li>Piano</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Discografia</h2>
+    <table>
+        <tr>
+            <th>Any</th>
+            <th>Àlbum</th>
+            <th>Número de cançons</th>
+        </tr>
+        <tr><td>1973</td><td>Queen</td><td>10</td></tr>
+        <tr><td>1974</td><td>Queen II</td><td>11</td></tr>
+        <tr><td>1974</td><td>Sheer Heart Attack</td><td>13</td></tr>
+        <tr><td>1975</td><td>A Night at the Opera</td><td>12</td></tr>
+        <tr><td>1977</td><td>News of the World</td><td>11</td></tr>
+        <tr><td>1980</td><td>The Game</td><td>10</td></tr>
+    </table>
+</section>
+
+<section>
+    <h2>Vídeos</h2>
+    <div class="flex">
+        <iframe src="https://www.youtube.com/embed/fJ9rUzIMcZQ" allowfullscreen></iframe>
+        <iframe src="https://www.youtube.com/embed/kijpcUv-b8M" allowfullscreen></iframe>
+        <iframe src="https://www.youtube.com/embed/04854XqcfCY" allowfullscreen></iframe>
+        <iframe src="https://www.youtube.com/embed/HgzGwKwLmgM" allowfullscreen></iframe>
+        <iframe src="https://www.youtube.com/embed/-tJYN-eG1zk" allowfullscreen></iframe>
+        <iframe src="https://www.youtube.com/embed/rY0WxgSXdEE" allowfullscreen></iframe>
+    </div>
+</section>
+
+<section>
+    <h2>Mapa d'origen (Londres)</h2>
+    <iframe src="https://www.google.com/maps?q=London&output=embed" 
+    width="100%" 
+    height="300"
+    style="border:0;"   
+    allowfullscreen="">
+    </iframe>
+
+</section>
+
+<footer>
+    MUSIC BOX ,Tous droits réservés.
+</footer>
+
+</body>
+</html>
